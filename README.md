@@ -1,6 +1,6 @@
 # Hi there! 👋 I'm a Statistics & Data Science Student
 
-🎓 **Master 1 Student in Statistics and Data Science**  
+🎓 **Master 3 Student in Statistics and Data Science**  
 🏫 ENSSEA – National Higher School of Statistics and Applied Economics
 
 I'm passionate about **Data Science, Machine Learning, Statistical Analysis and Artificial Intelligence**.
